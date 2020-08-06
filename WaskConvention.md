@@ -1,6 +1,6 @@
 ### 목차
-1. [코딩 컨벤션](https://github.com/naccoro/WASK-Android/wiki/_new#%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-2. [커밋 메시지 컨벤션](https://github.com/naccoro/WASK-Android/wiki/_new#%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+1. [코딩 컨벤션](https://github.com/naccoro/WASK-Android/wiki/WaskConvention/_edit#1-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+2. [커밋 메시지 컨벤션](https://github.com/naccoro/WASK-Android/wiki/WaskConvention/_edit#2-%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 <br>
 
 ## 1. 코딩 컨벤션
