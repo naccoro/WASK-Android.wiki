@@ -4,14 +4,16 @@
 <br>
 
 ## 1. 코딩 컨벤션
-기본적으로 [캠퍼스 핵데이 Java 코딩 컨벤션](https://naver.github.io/hackday-conventions-java/)를 따른다.  
-변수명은 약어를 사용하지 않는다.
-
-> ex)   
-> settingBtn(X) → settingButton(O)  
-> ll(X) → linearLayout(O)  
-> tv_card(X) → textview_card(O)  
+- 기본적으로 [캠퍼스 핵데이 Java 코딩 컨벤션](https://naver.github.io/hackday-conventions-java/)를 따른다.  
+- 변수명은 약어를 사용하지 않는다.
+    > ex)   
+    > settingBtn(X) → settingButton(O)  
+    > ll(X) → linearLayout(O)  
+    > tv_card(X) → textview_card(O)  
 <br>
+
+- resource naming은 아래 참고  
+    <img src="https://user-images.githubusercontent.com/37680108/89560970-d030d300-d852-11ea-8060-585e7632469e.png" width="600">
 
 ## 2. 커밋 메시지 컨벤션
 ```
