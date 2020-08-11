@@ -5,6 +5,7 @@
 - `setTitle(String title)` 타이틀 지정
 - `setMessage(String message)` 다이얼로그 메시지 지정
 - `setContent(int layoutRes)`
+- `setContentCallback(WaskDialog.ContentViewCallback callback)` 적용한 컨텐츠를 조작하기 위한 콜백 추가
 - `addHorizontalButton(String text, WaskDialog.OnClickListener listener)`가로로 배열될 버튼을 추가
 - `addVerticalButton(String text, WaskDialog.OnClickListener listener)`세로로 배열될 버튼을 추가
 
@@ -13,6 +14,15 @@
 - 모든 속성은 Nullable 합니다. 
 - 버튼 추가는 중복해서 가능합니다.
 - 가로 버튼과 세로 버튼을 모두 추가했을 경우, 세로 버튼을 위에 배치하고 가로 버튼은 가장 아래에 배치됩니다.
+
+#### WaskDialog.ContentViewCallback
+```
+public interface ContentViewCallback {
+    void onContentViewAttached(View view);
+}
+```
+- `View view` : 다이얼로그에 적용된 컨텐츠를 inflate한 View
+    - 컨텐츠로 적용된 뷰에 접근하여 조작을 할 수 있습니다.
 
 #### WaskDialog.OnClickListener
 ```
